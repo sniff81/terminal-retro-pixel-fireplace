@@ -50,10 +50,10 @@ volatile int running = 1;
  */
 
 /* Controls how high the flames reach (1 = very low, 12 = full height up to top). */
-static int flame_height = 10;
+static int flame_height = 9;
 
 /* Controls how high the outer side flames reach (0 = low/minimal, 12 = full height). */
-static int flame_side_height = 10;
+static int flame_side_height = 9;
 
 typedef struct {
     bool active;
