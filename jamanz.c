@@ -55,7 +55,7 @@ volatile int running = 1;
 static int flame_height = 9;
 
 /* Controls how high the outer side flames reach (0 = low/minimal, 12 = full height). */
-static int flame_side_height = 9;
+static int flame_side_height = 8;
 
 /* Controls ONLY the flame speed (1.0 = normal, higher = faster flames, e.g. 60.0). */
 static double fire_speed = 60.0;
@@ -89,7 +89,7 @@ static double fire_bounce_phase = 0.0;
 
 /* Match JavaScript retro-crunch flame constants. */
 static const double FIRE_CRUNCH = 0.70;
-static const double FIRE_CHUNK = 0.90;
+static const double FIRE_CHUNK = 0.50;
 static const double FIRE_EDGE_BREAK = 0.50;
 static const double FIRE_SNAP = 0.10;
 
