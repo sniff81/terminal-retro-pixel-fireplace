@@ -3,11 +3,7 @@ a retro pixel fireplace for the terminal
 <br><br>
 
 
-
-
-https://github.com/user-attachments/assets/6ee92fc0-ceb7-4075-9997-95042d99f4c1
-
-
+https://github.com/user-attachments/assets/391616c2-6498-485f-8857-ac87a0e642c0
 
 
 <br><br>
