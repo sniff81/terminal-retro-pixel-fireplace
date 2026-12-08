@@ -1,5 +1,5 @@
 # terminal-retro-pixel-fireplace
-a retro pixel fireplace for the terminal
+A retro pixel fireplace for the terminal
 <br><br>
 
 A combination of Doom Fire Algorithm + Cellular
