@@ -58,7 +58,7 @@ volatile int running = 1;
 static int flame_height = 11;
 
 /* Controls how high the outer side flames reach (0 = low/minimal, 12 = full height). */
-static int flame_side_height = 9;
+static int flame_side_height = 8;
 
 /* Controls ONLY the flame speed (1.0 = normal, higher = faster flames, e.g. 60.0). */
 static double fire_speed = 1.0;
